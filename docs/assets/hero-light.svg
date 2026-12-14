@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="FinBot — Local-first UPI and credit card reward optimizer">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <radialGradient id="glow-emerald-light" cx="22%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#10b981" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0f172a" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent-line-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#10b981" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#10b981" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base & Grid -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg-light)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid-light)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow-emerald-light)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" fill="none" stroke="#0f172a" stroke-opacity="0.1" stroke-width="1.5"/>
+  <rect x="140" y="0" width="920" height="2" fill="url(#accent-line-light)"/>
+
+  <!-- Emblem Mark -->
+  <g transform="translate(76, 88)">
+    <rect x="0" y="0" width="76" height="76" rx="18" fill="#0f172a" stroke="#10b981" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="6" y="6" width="64" height="64" rx="13" fill="#10b981" fill-opacity="0.12"/>
+    <path d="M25 23 H50 M25 32 H48 M25 23 C36 23 41 26 41 32 C41 38 35 42 25 42 L43 56" fill="none" stroke="#10b981" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="52" cy="53" r="4" fill="#10b981"/>
+  </g>
+
+  <!-- Wordmark & Tagline -->
+  <g transform="translate(176, 94)">
+    <text x="0" y="44" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.8">Fin<tspan fill="#059669">Bot</tspan></text>
+    <text x="2" y="78" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="-0.2">Deterministic reward routing &amp; limit guardrails for Indian UPI + cards</text>
+
+    <!-- Minimal Spec Chips -->
+    <g transform="translate(2, 104)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500">
+      <rect x="0" y="0" width="108" height="28" rx="6" fill="#ffffff" stroke="#0f172a" stroke-opacity="0.12"/>
+      <circle cx="15" cy="14" r="3.5" fill="#059669"/>
+      <text x="26" y="18" fill="#0f172a">Local-First</text>
+
+      <rect x="118" y="0" width="102" height="28" rx="6" fill="#ffffff" stroke="#0f172a" stroke-opacity="0.12"/>
+      <text x="132" y="18" fill="#475569">IndexedDB</text>
+
+      <rect x="230" y="0" width="114" height="28" rx="6" fill="#ffffff" stroke="#0f172a" stroke-opacity="0.12"/>
+      <text x="243" y="18" fill="#475569">Zero Backend</text>
+    </g>
+  </g>
+
+  <!-- Right-side Schematic: Deterministic Routing Preview -->
+  <g transform="translate(812, 54)">
+    <rect x="0" y="0" width="320" height="212" rx="14" fill="#ffffff" stroke="#0f172a" stroke-opacity="0.12" stroke-width="1.2"/>
+    <rect x="0" y="0" width="320" height="34" rx="14" fill="#f1f5f9"/>
+    <rect x="0" y="20" width="320" height="14" fill="#f1f5f9"/>
+    <line x1="0" y1="34" x2="320" y2="34" stroke="#0f172a" stroke-opacity="0.08"/>
+
+    <circle cx="18" cy="17" r="4" fill="#cbd5e1"/>
+    <circle cx="32" cy="17" r="4" fill="#cbd5e1"/>
+    <circle cx="46" cy="17" r="4" fill="#cbd5e1"/>
+    <text x="298" y="21" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">smart-pay.ts</text>
+
+    <text x="20" y="62" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">CONTEXT</text>
+    <text x="20" y="82" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">₹850 · Groceries · QR</text>
+
+    <line x1="28" y1="94" x2="28" y2="112" stroke="#059669" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+    <rect x="18" y="114" width="284" height="78" rx="10" fill="#10b981" fill-opacity="0.08" stroke="#059669" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="32" y="136" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">BEST COMBO · 3.0% EFFECTIVE</text>
+    <text x="32" y="158" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600">PayZApp + HDFC RuPay CC</text>
+    <text x="32" y="178" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Est. ₹25.50 · Cap &amp; Util &lt;30% OK</text>
+  </g>
+</svg>
